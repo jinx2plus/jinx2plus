@@ -121,16 +121,19 @@ AI창궐 시대에 어떻게 하면 밥그릇을 뻇기지 않을지 계속 고�
   </tr>
   <tr>
     <td valign="top" width="50%">
-      <h4>AI-Assisted Development Workflow</h4>
-      <img src="https://img.shields.io/badge/Claude-Planning-D97757?style=for-the-badge" alt="Claude Planning" />
-      <img src="https://img.shields.io/badge/Codex-Code%20%26%20Debugging-1F2937?style=for-the-badge" alt="Codex" />
-      <img src="https://img.shields.io/badge/T3%20Code-AI%20UI-7C3AED?style=for-the-badge" alt="T3 Code" />
-      <img src="https://img.shields.io/badge/Grok%20Bot-AI%20Bot-111827?style=for-the-badge" alt="Grok Bot" />
+      <h4>AI Models | 모델</h4>
+      <img src="https://img.shields.io/badge/Claude-Planning-D97757?style=for-the-badge" alt="Claude - Planning" />
+      <img src="https://img.shields.io/badge/Gemini-Subscribed-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini - Subscribed" />
       <img src="https://img.shields.io/badge/Grok-Code%20Review%20%26%20Assistance-374151?style=for-the-badge" alt="Grok - Code Review and Assistance" />
-      <img src="https://img.shields.io/badge/Muse-AI%20Bot-111827?style=for-the-badge" alt="Muse AI Bot" />
-      <img src="https://img.shields.io/badge/%ED%94%BC%ED%81%B4-AI%20Bot-111827?style=for-the-badge" alt="피클 AI Bot" />
+      <h4>Agent Harness | 코딩 에이전트 실행 환경</h4>
+      <img src="https://img.shields.io/badge/Codex-Code%20%26%20Debugging-1F2937?style=for-the-badge" alt="Codex - Code and Debugging" />
     </td>
     <td valign="top" width="50%">
+      <h4>Multiplexer | 에이전트 통합 인터페이스</h4>
+      <img src="https://img.shields.io/badge/T3%20Code-Agent%20Control%20UI-7C3AED?style=for-the-badge" alt="T3 Code - Agent Control UI" />
+      <h4>AI Bots | 작업별 보조 봇</h4>
+      <img src="https://img.shields.io/badge/Muse-AI%20Bot-111827?style=for-the-badge" alt="Muse AI Bot" />
+      <img src="https://img.shields.io/badge/%ED%94%BC%ED%81%B4-AI%20Bot-111827?style=for-the-badge" alt="피클 AI Bot" />
       <h4>Tools & VCS</h4>
       <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
       <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
