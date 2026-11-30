@@ -124,7 +124,6 @@ AI창궐 시대에 어떻게 하면 밥그릇을 뻇기지 않을지 계속 고�
       <h4>AI Models | 모델</h4>
       <img src="https://img.shields.io/badge/Claude-Planning-D97757?style=for-the-badge" alt="Claude - Planning" />
       <img src="https://img.shields.io/badge/Gemini-Subscribed-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini - Subscribed" />
-      <img src="https://img.shields.io/badge/Grok-Code%20Review%20%26%20Assistance-374151?style=for-the-badge" alt="Grok - Code Review and Assistance" />
       <h4>Agent Harness | 코딩 에이전트 실행 환경</h4>
       <img src="https://img.shields.io/badge/Codex-Code%20%26%20Debugging-1F2937?style=for-the-badge" alt="Codex - Code and Debugging" />
     </td>
